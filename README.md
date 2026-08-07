@@ -1,2 +1,2 @@
-# calculadora-react
-calculadora feita com o react
+# Calculadora
+Calculadora
